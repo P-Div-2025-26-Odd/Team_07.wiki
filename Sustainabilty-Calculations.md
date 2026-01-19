@@ -1,4 +1,4 @@
-# Calculations — Embodied energy of consumables
+# Calculations 
 
 | Consumables   | Quantity | Length (cm) | breadth (cm) | Height (cm) | Weight (kg) | Total Weight      | Embodied Energy (MJ/m^3) | Total Embodied Energy (MJ) |
 |---------------|----------|------------|-----------|---------------|-------------|-------------------|-------------------------------|----------------------------|
